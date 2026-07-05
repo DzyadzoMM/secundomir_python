@@ -1,0 +1,13 @@
+# Віртуальне середовище
+.venv/
+venv/
+ENV/
+
+# Тимчасові папки PyInstaller
+build/
+dist/
+*.spec
+
+# Кеш Python
+__pycache__/
+*.pyc
